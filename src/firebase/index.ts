@@ -10,13 +10,28 @@ import { useDoc } from "./firestore/use-doc";
 import { FirebaseProvider, useFirebase, useFirebaseApp, useFirestore } from "./provider";
 import { FirebaseClientProvider } from "./client-provider";
 
+const requiredFirebaseEnvVars = [
+  "NEXT_PUBLIC_FIREBASE_API_KEY",
+  "NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN",
+  "NEXT_PUBLIC_FIREBASE_PROJECT_ID",
+  "NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET",
+  "NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID",
+  "NEXT_PUBLIC_FIREBASE_APP_ID",
+] as const;
+
+for (const envVar of requiredFirebaseEnvVars) {
+  if (!process.env[envVar]) {
+    throw new Error(`Missing required Firebase environment variable: ${envVar}`);
+  }
+}
+
 const firebaseConfig = {
-  apiKey: "AIzaSyBp4gyQe7qwrGgP_GexgsnKk7dWaHimprQ",
-  authDomain: "dr-matieai-landing.firebaseapp.com",
-  projectId: "dr-matieai-landing",
-  storageBucket: "dr-matieai-landing.appspot.com",
-  messagingSenderId: "409371858408",
-  appId: "1:409371858408:web:c01a141bc9c06b6016405d"
+  apiKey: process.env.NEXT_PUBLIC_FIREBASE_API_KEY!,
+  authDomain: process.env.NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN!,
+  projectId: process.env.NEXT_PUBLIC_FIREBASE_PROJECT_ID!,
+  storageBucket: process.env.NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET!,
+  messagingSenderId: process.env.NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID!,
+  appId: process.env.NEXT_PUBLIC_FIREBASE_APP_ID!,
 };
 
 type FirebaseInstances = {
@@ -36,8 +51,12 @@ export function initializeFirebase(): FirebaseInstances {
   const app = !getApps().length ? initializeApp(firebaseConfig) : getApp();
   
   if (typeof window !== 'undefined' && process.env.NODE_ENV === 'production') {
+    if (!process.env.NEXT_PUBLIC_RECAPTCHA_SITE_KEY) {
+      throw new Error("Missing required Firebase environment variable: NEXT_PUBLIC_RECAPTCHA_SITE_KEY");
+    }
+
     initializeAppCheck(app, {
-      provider: new ReCaptchaV3Provider('6Lfl1QgsAAAAAGaiQavNfNvzlZgFAI6e8SeM5owH'),
+      provider: new ReCaptchaV3Provider(process.env.NEXT_PUBLIC_RECAPTCHA_SITE_KEY),
       isTokenAutoRefreshEnabled: true,
     });
   }
