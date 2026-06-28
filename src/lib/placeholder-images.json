@@ -1,0 +1,1075 @@
+{
+  "healthProfessionals": [
+    {
+      "category": "Primary Care",
+      "name": "General Practitioner (GP)",
+      "imageUrl": "https://images.unsplash.com/photo-1645066928295-2506defde470?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwcmltYXJ5JTIwZG9jdG9yfGVufDB8fHx8MTc2MjEzNTU5OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "availability": "Virtual & In-Person",
+      "type": "Private",
+      "country": "South Africa"
+    },
+    {
+      "category": "Primary Care",
+      "name": "Family Medicine Physician",
+      "imageUrl": "https://images.unsplash.com/photo-1674702734929-2f301792ddae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cHJpbWFyeSUyMGRvY3RvcnxlbnwwfHx8fDE3NjIxMzU1OTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Public",
+      "country": "South Africa"
+    },
+    {
+      "category": "Primary Care",
+      "name": "Internist (Internal Medicine Physician)",
+      "imageUrl": "https://images.unsplash.com/photo-1753487050407-8e92c66d9af4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwcmltYXJ5JTIwZG9jdG9yfGVufDB8fHx8MTc2MjEzNTU5OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "availability": "Virtual",
+      "type": "Private",
+      "country": "Kenya"
+    },
+    {
+      "category": "Primary Care",
+      "name": "Paediatrician",
+      "imageUrl": "https://images.unsplash.com/photo-1589104759909-e355f8999f7e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwcmltYXJ5JTIwZG9jdG9yfGVufDB8fHx8MTc2MjEzNTU5OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Private",
+      "country": "South Africa"
+    },
+    {
+      "category": "Primary Care",
+      "name": "Geriatrician",
+      "imageUrl": "https://images.unsplash.com/photo-1589104759909-e355f8999f7e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwcmltYXJ5JTIwZG9jdG9yfGVufDB8fHx8MTc2MjEzNTU5OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "availability": "Virtual & In-Person",
+      "type": "Public",
+      "country": "Nigeria"
+    },
+    {
+      "category": "Medical Specialists",
+      "name": "Allergist / Immunologist",
+      "imageUrl": "https://images.unsplash.com/photo-1582750433449-648ed127bb54?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtZWRpY2FsJTIwZG9jdG9yfGVufDB8fHx8MTc2MjEzNTU5OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "availability": "Virtual & In-Person",
+      "type": "Private",
+      "country": "South Africa"
+    },
+    {
+      "category": "Medical Specialists",
+      "name": "Anesthesiologist",
+      "imageUrl": "https://images.unsplash.com/photo-1532938911079-1b06ac7ceec7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtZWRpY2FsJTIwZG9jdG9yfGVufDB8fHx8MTc2MjEzNTU5OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Public",
+      "country": "South Africa"
+    },
+    {
+      "category": "Medical Specialists",
+      "name": "Cardiologist",
+      "imageUrl": "https://images.unsplash.com/photo-1532938911079-1b06ac7ceec7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtZWRpY2FsJTIwZG9jdG9yfGVufDB8fHx8MTc2MjEzNTU5OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "availability": "Virtual & In-Person",
+      "type": "Private",
+      "country": "Ghana"
+    },
+    {
+      "category": "Medical Specialists",
+      "name": "Dermatologist",
+      "imageUrl": "https://images.unsplash.com/photo-1532938911079-1b06ac7ceec7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtZWRpY2FsJTIwZG9jdG9yfGVufDB8fHx8MTc2MjEzNTU5OXww&ixlibrb-4.1.0&q=80&w=1080",
+      "availability": "Virtual",
+      "type": "Private",
+      "country": "South Africa"
+    },
+    {
+      "category": "Medical Specialists",
+      "name": "Emergency Medicine Physician",
+      "imageUrl": "https://images.unsplash.com/photo-1532938911079-1b06ac7ceec7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtZWRpY2FsJTIwZG9jdG9yfGVufDB8fHx8MTc2MjEzNTU5OXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Public",
+      "country": "South Africa"
+    },
+    {
+      "category": "Medical Specialists",
+      "name": "Endocrinologist",
+      "imageUrl": "https://images.unsplash.com/photo-1618498082410-b4aa22193b38?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxtZWRpY2FsJTIwZG9jdG9yfGVufDB8fHx8MTc2MjEzNTU5OXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "Virtual & In-Person",
+      "type": "Private",
+      "country": "South Africa"
+    },
+    {
+      "category": "Medical Specialists",
+      "name": "Gastroenterologist",
+      "imageUrl": "https://images.unsplash.com/photo-1532938911079-1b06ac7ceec7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtZWRpY2FsJTIwZG9jdG9yfGVufDB8fHx8MTc2MjEzNTU5OXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Public",
+      "country": "South Africa"
+    },
+    {
+      "category": "Medical Specialists",
+      "name": "Geneticist (Medical Genetics Physician)",
+      "imageUrl": "https://images.unsplash.com/photo-1505751172876-fa1923c5c528?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtZWRpY2FsJTIwZG9jdG9yfGVufDB8fHx8MTc2MjEzNTU5OXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "Virtual",
+      "type": "Private",
+      "country": "Nigeria"
+    },
+    {
+      "category": "Medical Specialists",
+      "name": "Haematologist",
+      "imageUrl": "https://images.unsplash.com/photo-1612349316228-5942a9b489c2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtZWRpY2FsJTIwZG9jdG9yfGVufDB8fHx8MTc2MjEzNTU5OXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "Virtual & In-Person",
+      "type": "Public",
+      "country": "South Africa"
+    },
+    {
+      "category": "Medical Specialists",
+      "name": "Hepatologist",
+      "imageUrl": "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bWVkaWNhbCUyMGRvY3RvcnxlbnwwfHx8fDE3NjIxMzU1OTl8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Private",
+      "country": "South Africa"
+    },
+    {
+      "category": "Medical Specialists",
+      "name": "Hospice and Palliative Medicine Specialist",
+      "imageUrl": "https://images.unsplash.com/photo-1638202993928-7267aad84c31?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtZWRpY2FsJTIwZG9jdG9yfGVufDB8fHx8MTc2MjEzNTU5OXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Public",
+      "country": "Kenya"
+    },
+    {
+      "category": "Medical Specialists",
+      "name": "Hospitalist",
+      "imageUrl": "https://images.unsplash.com/photo-1532938911079-1b06ac7ceec7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtZWRpY2FsJTIwZG9jdG9yfGVufDB8fHx8MTc2MjEzNTU5OXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Public",
+      "country": "South Africa"
+    },
+    {
+      "category": "Medical Specialists",
+      "name": "Infectious Disease Specialist",
+      "imageUrl": "https://images.unsplash.com/photo-1584432810601-6c7f27d2362b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtZWRpY2FsJTIwZG9jdG9yfGVufDB8fHx8MTc2MjEzNTU5OXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "Virtual & In-Person",
+      "type": "Public",
+      "country": "South Africa"
+    },
+    {
+      "category": "Medical Specialists",
+      "name": "Nephrologist",
+      "imageUrl": "https://images.unsplash.com/photo-1532938911079-1b06ac7ceec7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtZWRpY2FsJTIwZG9jdG9yfGVufDB8fHx8MTc2MjEzNTU5OXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "Virtual & In-Person",
+      "type": "Private",
+      "country": "South Africa"
+    },
+    {
+      "category": "Medical Specialists",
+      "name": "Neurologist",
+      "imageUrl": "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bWVkaWNhbCUyMGRvY3RvcnxlbnwwfHx8fDE3NjIxMzU1OTl8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "Virtual & In-Person",
+      "type": "Private",
+      "country": "Nigeria"
+    },
+    {
+      "category": "Medical Specialists",
+      "name": "Nuclear Medicine Specialist",
+      "imageUrl": "https://images.unsplash.com/photo-1582750433449-648ed127bb54?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtZWRpY2FsJTIwZG9jdG9yfGVufDB8fHx8MTc2MjEzNTU5OXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Public",
+      "country": "South Africa"
+    },
+    {
+      "category": "Medical Specialists",
+      "name": "Obstetrician/Gynaecologist (OB/GYN)",
+      "imageUrl": "https://images.unsplash.com/photo-1638202993928-7267aad84c31?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtZWRpY2FsJTIwZG9jdG9yfGVufDB8fHx8MTc2MjEzNTU5OXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "Virtual & In-Person",
+      "type": "Private",
+      "country": "South Africa"
+    },
+    {
+      "category": "Medical Specialists",
+      "name": "Oncologist (Medical, Radiation, Surgical)",
+      "imageUrl": "https://images.unsplash.com/photo-1584432810601-6c7f27d2362b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtZWRpY2FsJTIwZG9jdG9yfGVufDB8fHx8MTc2MjEzNTU5OXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "Virtual & In-Person",
+      "type": "Private",
+      "country": "South Africa"
+    },
+    {
+      "category": "Medical Specialists",
+      "name": "Ophthalmologist",
+      "imageUrl": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtZWRpY2FsJTIwZG9jdG9yfGVufDB8fHx8MTc2MjEzNTU5OXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Private",
+      "country": "South Africa"
+    },
+    {
+      "category": "Medical Specialists",
+      "name": "Osteopath",
+      "imageUrl": "https://images.unsplash.com/photo-1584432810601-6c7f27d2362b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtZWRpY2FsJTIwZG9jdG9yfGVufDB8fHx8MTc2MjEzNTU5OXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Private",
+      "country": "South Africa"
+    },
+    {
+      "category": "Medical Specialists",
+      "name": "Otolaryngologist (ENT)",
+      "imageUrl": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtZWRpY2FsJTIwZG9jdG9yfGVufDB8fHx8MTc2MjEzNTU5OXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "Virtual & In-Person",
+      "type": "Private",
+      "country": "South Africa"
+    },
+    {
+      "category": "Medical Specialists",
+      "name": "Pathologist",
+      "imageUrl": "https://images.unsplash.com/photo-1584432810601-6c7f27d2362b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtZWRpY2FsJTIwZG9jdG9yfGVufDB8fHx8MTc2MjEzNTU5OXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Public",
+      "country": "South Africa"
+    },
+    {
+      "category": "Medical Specialists",
+      "name": "Physiatrist (Physical Medicine & Rehabilitation)",
+      "imageUrl": "https://images.unsplash.com/photo-1618498082410-b4aa22193b38?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxtZWRpY2FsJTIwZG9jdG9yfGVufDB8fHx8MTc2MjEzNTU5OXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Private",
+      "country": "South Africa"
+    },
+    {
+      "category": "Medical Specialists",
+      "name": "Plastic Surgeon",
+      "imageUrl": "https://images.unsplash.com/photo-1612349316228-5942a9b489c2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtZWRpY2FsJTIwZG9jdG9yfGVufDB8fHx8MTc2MjEzNTU5OXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Private",
+      "country": "South Africa"
+    },
+    {
+      "category": "Medical Specialists",
+      "name": "Preventative Medicine Specialist",
+      "imageUrl": "https://images.unsplash.com/photo-1505751172876-fa1923c5c528?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtZWRpY2FsJTIwZG9jdG9yfGVufDB8fHx8MTc2MjEzNTU5OXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "Virtual",
+      "type": "Public",
+      "country": "South Africa"
+    },
+    {
+      "category": "Medical Specialists",
+      "name": "Psychiatrist",
+      "imageUrl": "https://images.unsplash.com/photo-1612349316228-5942a9b489c2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtZWRpY2FsJTIwZG9jdG9yfGVufDB8fHx8MTc2MjEzNTU5OXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "Virtual & In-Person",
+      "type": "Private",
+      "country": "South Africa"
+    },
+    {
+      "category": "Medical Specialists",
+      "name": "Pulmonologist",
+      "imageUrl": "https://images.unsplash.com/photo-161849_8082410-b4aa22193b38?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxtZWRpY2FsJTIwZG9jdG9yfGVufDB8fHx8MTc2MjEzNTU5OXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Public",
+      "country": "South Africa"
+    },
+    {
+      "category": "Medical Specialists",
+      "name": "Radiologist",
+      "imageUrl": "https://images.unsplash.com/photo-1582750433449-648ed127bb54?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtZWRpY2FsJTIwZG9jdG9yfGVufDB8fHx8MTc2MjEzNTU5OXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Public",
+      "country": "South Africa"
+    },
+    {
+      "category": "Medical Specialists",
+      "name": "Rheumatologist",
+      "imageUrl": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtZWRpY2FsJTIwZG9jdG9yfGVufDB8fHx8MTc2MjEzNTU5OXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "Virtual & In-Person",
+      "type": "Private",
+      "country": "South Africa"
+    },
+    {
+      "category": "Medical Specialists",
+      "name": "Sleep Medicine Specialist",
+      "imageUrl": "https://images.unsplash.com/photo-1618498082410-b4aa22193b38?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxtZWRpY2FsJTIwZG9jdG9yfGVufDB8fHx8MTc2MjEzNTU5OXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "Virtual",
+      "type": "Private",
+      "country": "South Africa"
+    },
+    {
+      "category": "Medical Specialists",
+      "name": "Sports Medicine Specialist",
+      "imageUrl": "https://images.unsplash.com/photo-1532938911079-1b06ac7ceec7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtZWRpY2FsJTIwZG9jdG9yfGVufDB8fHx8MTc2MjEzNTU5OXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Private",
+      "country": "South Africa"
+    },
+    {
+      "category": "Medical Specialists",
+      "name": "Toxicologist (Medical)",
+      "imageUrl": "https://images.unsplash.com/photo-1612349316228-5942a9b489c2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtZWRpY2FsJTIwZG9jdG9yfGVufDB8fHx8MTc2MjEzNTU5OXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "Virtual",
+      "type": "Public",
+      "country": "South Africa"
+    },
+    {
+      "category": "Medical Specialists",
+      "name": "Urologist",
+      "imageUrl": "https://images.unsplash.com/photo-1505751172876-fa1923c5c528?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtZWRpY2FsJTIwZG9jdG9yfGVufDB8fHx8MTc2MjEzNTU5OXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "Virtual & In-Person",
+      "type": "Private",
+      "country": "South Africa"
+    },
+    {
+      "category": "Surgical Specialists",
+      "name": "General Surgeon",
+      "imageUrl": "https://images.unsplash.com/photo-1691934338662-2ce7f3134f36?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c3VyZ2ljYWwlMjBkb2N0b3J8ZW58MHx8fHwxNzYyMTM1NTk5fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Public",
+      "country": "South Africa"
+    },
+    {
+      "category": "Surgical Specialists",
+      "name": "Cardiac Surgeon / Cardiothoracic Surgeon",
+      "imageUrl": "https://images.unsplash.com/photo-1605348176933-171260d50412?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzdXJnaWNhbCUyMGRvY3RvcnxlbnwwfHx8fDE3NjIxMzU1OTl8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Private",
+      "country": "South Africa"
+    },
+    {
+      "category": "Surgical Specialists",
+      "name": "Colorectal Surgeon",
+      "imageUrl": "https://images.unsplash.com/photo-1594819246185-dbf1d40ebeaf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzdXJnaWNhbCUyMGRvY3RvcnxlbnwwfHx8fDE3NjIxMzU1OTl8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Public",
+      "country": "South Africa"
+    },
+    {
+      "category": "Surgical Specialists",
+      "name": "Neurosurgeon",
+      "imageUrl": "https://images.unsplash.com/photo-1691934338633-178293da4a99?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzdXJnaWNhbCUyMGRvY3RvcnxlbnwwfHx8fDE3NjIxMzU1OTl8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Private",
+      "country": "South Africa"
+    },
+    {
+      "category": "Surgical Specialists",
+      "name": "Orthopaedic Surgeon",
+      "imageUrl": "https://images.unsplash.com/photo-1691933880591-562bb3f56374?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzdXJnaWNhbCUyMGRvY3RvcnxlbnwwfHx8fDE3NjIxMzU1OTl8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Private",
+      "country": "South Africa"
+    },
+    {
+      "category": "Surgical Specialists",
+      "name": "Paediatric Surgeon",
+      "imageUrl": "https://images.unsplash.com/photo-1691934338603-af553029aaa3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzdXJnaWNhbCUyMGRvY3RvcnxlbnwwfHx8fDE3NjIxMzU1OTl8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Public",
+      "country": "South Africa"
+    },
+    {
+      "category": "Surgical Specialists",
+      "name": "Thoracic Surgeon",
+      "imageUrl": "https://images.unsplash.com/photo-1594819159323-b72124baafaa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzdXJnaWNhbCUyMGRvY3RvcnxlbnwwfHx8fDE3NjIxMzU1OTl8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Private",
+      "country": "South Africa"
+    },
+    {
+      "category": "Surgical Specialists",
+      "name": "Transplant Surgeon",
+      "imageUrl": "https://images.unsplash.com/photo-1691934338633-178293da4a99?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzdXJnaWNhbCUyMGRvY3RvcnxlbnwwfHx8fDE3NjIxMzU1OTl8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Public",
+      "country": "South Africa"
+    },
+    {
+      "category": "Surgical Specialists",
+      "name": "Trauma Surgeon",
+      "imageUrl": "https://images.unsplash.com/photo-1594819246185-dbf1d40ebeaf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzdXJnaWNhbCUyMGRvY3RvcnxlbnwwfHx8fDE3NjIxMzU1OTl8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Public",
+      "country": "South Africa"
+    },
+    {
+      "category": "Surgical Specialists",
+      "name": "Vascular Surgeon",
+      "imageUrl": "https://images.unsplash.com/photo-1605348176933-171260d50412?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzdXJnaWNhbCUyMGRvY3RvcnxlbnwwfHx8fDE3NjIxMzU1OTl8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Private",
+      "country": "South Africa"
+    },
+    {
+      "category": "Nursing Professionals",
+      "name": "Registered Nurse (RN)",
+      "imageUrl": "https://images.unsplash.com/photo-1643297654526-d78132dfd25d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxudXJzaW5nJTIwZG9jdG9yfGVufDB8fHx8MTc2MjEzNTU5OXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Public",
+      "country": "South Africa"
+    },
+    {
+      "category": "Nursing Professionals",
+      "name": "Licensed Practical Nurse (LPN) / Enrolled Nurse (EN)",
+      "imageUrl": "https://images.unsplash.com/photo-1562243061-204550d8a2c9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxudXJzaW5nJTIwZG9jdG9yfGVufDB8fHx8MTc2MjEzNTU5OXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Public",
+      "country": "South Africa"
+    },
+    {
+      "category": "Nursing Professionals",
+      "name": "Nurse Practitioner (NP)",
+      "imageUrl": "https://images.unsplash.com/photo-1577896851905-dc99e1f8b4b9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxudXJzaW5nJTIwZG9jdG9yfGVufDB8fHx8MTc2MjEzNTU5OXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "Virtual & In-Person",
+      "type": "Private",
+      "country": "South Africa"
+    },
+    {
+      "category": "Nursing Professionals",
+      "name": "Clinical Nurse Specialist (CNS)",
+      "imageUrl": "https://images.unsplash.com/photo-1562243061-204550d8a2c9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxudXJzaW5nJTIwZG9jdG9yfGVufDB8fHx8MTc2MjEzNTU5OXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Public",
+      "country": "South Africa"
+    },
+    {
+      "category": "Nursing Professionals",
+      "name": "Certified Nurse Midwife (CNM)",
+      "imageUrl": "https://images.unsplash.com/photo-1761234852163-23f2ededd04e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxudXJzaW5nJTIwZG9jdG9yfGVufDB8fHx8MTc2MjEzNTU5OXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Private",
+      "country": "South Africa"
+    },
+    {
+      "category": "Nursing Professionals",
+      "name": "Certified Registered Nurse Anesthetist (CRNA)",
+      "imageUrl": "https://images.unsplash.com/photo-1712782390367-6d9a2843d893?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxudXJzaW5nJTIwZG9jdG9yfGVufDB8fHx8MTc2MjEzNTU5OXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Public",
+      "country": "South Africa"
+    },
+    {
+      "category": "Nursing Professionals",
+      "name": "Nursing Assistant / CNA / Care Worker",
+      "imageUrl": "https://images.unsplash.com/photo-1643297654416-05795d62e39c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxudXJzaW5nJTIwZG9jdG9yfGVufDB8fHx8MTc2MjEzNTU5OXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Private",
+      "country": "South Africa"
+    },
+    {
+      "category": "Nursing Professionals",
+      "name": "Public Health Nurse",
+      "imageUrl": "https://images.unsplash.com/photo-1562243061-204550d8a2c9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxudXJzaW5nJTIwZG9jdG9yfGVufDB8fHx8MTc2MjEzNTU5OXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "Virtual & In-Person",
+      "type": "Public",
+      "country": "South Africa"
+    },
+    {
+      "category": "Nursing Professionals",
+      "name": "School Nurse",
+      "imageUrl": "https://images.unsplash.com/photo-1562243061-204550d8a2c9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxudXJzaW5nJTIwZG9jdG9yfGVufDB8fHx8MTc2MjEzNTU5OXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Public",
+      "country": "South Africa"
+    },
+    {
+      "category": "Nursing Professionals",
+      "name": "Occupational Health Nurse",
+      "imageUrl": "https://images.unsplash.com/photo-1761234852163-23f2ededd04e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxudXJzaW5nJTIwZG9jdG9yfGVufDB8fHx8MTc2MjEzNTU5OXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Private",
+      "country": "South Africa"
+    },
+    {
+      "category": "Nursing Professionals",
+      "name": "Oncology Nurse",
+      "imageUrl": "https://images.unsplash.com/photo-1577896851905-dc99e1f8b4b9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxudXJzaW5nJTIwZG9jdG9yfGVufDB8fHx8MTc2MjEzNTU5OXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Private",
+      "country": "South Africa"
+    },
+    {
+      "category": "Nursing Professionals",
+      "name": "Critical Care Nurse",
+      "imageUrl": "https://images.unsplash.com/photo-1562243061-204550d8a2c9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxudXJzaW5nJTIwZG9jdG9yfGVufDB8fHx8MTc2MjEzNTU5OXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Public",
+      "country": "South Africa"
+    },
+    {
+      "category": "Nursing Professionals",
+      "name": "Psychiatric Nurse",
+      "imageUrl": "https://images.unsplash.com/photo-1577896851905-dc99e1f8b4b9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxudXJzaW5nJTIwZG9jdG9yfGVufDB8fHx8MTc2MjEzNTU5OXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "Virtual & In-Person",
+      "type": "Private",
+      "country": "South Africa"
+    },
+    {
+      "category": "Mental & Behavioral Health",
+      "name": "Psychologist (Clinical, Counselling, etc.)",
+      "imageUrl": "https://images.unsplash.com/photo-1592323818279-0ff7babdcb75?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtZW50YWwlMjBkb2N0b3J8ZW58MHx8fHwxNzYyMTM1NTk5fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "Virtual",
+      "type": "Private",
+      "country": "South Africa"
+    },
+    {
+      "category": "Mental & Behavioral Health",
+      "name": "Clinical Social Worker (LCSW, MSW)",
+      "imageUrl": "https://images.unsplash.com/photo-1761664686024-08571ba1cb5f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtZW50YWwlMjBkb2N0b3J8ZW58MHx8fHwxNzYyMTM1NTk5fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "Virtual & In-Person",
+      "type": "Public",
+      "country": "South Africa"
+    },
+    {
+      "category": "Mental & Behavioral Health",
+      "name": "Licensed Professional Counselor (LPC)",
+      "imageUrl": "https://images.unsplash.com/photo-1645066928295-2506defde470?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtZW50YWwlMjBkb2N0b3J8ZW58MHx8fHwxNzYyMTM1NTk5fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "Virtual",
+      "type": "Private",
+      "country": "South Africa"
+    },
+    {
+      "category": "Mental & Behavioral Health",
+      "name": "Marriage and Family Therapist (MFT)",
+      "imageUrl": "https://images.unsplash.com/photo-1761664686024-08571ba1cb5f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtZW50YWwlMjBkb2N0b3J8ZW58MHx8fHwxNzYyMTM1NTk5fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "Virtual & In-Person",
+      "type": "Private",
+      "country": "South Africa"
+    },
+    {
+      "category": "Mental & Behavioral Health",
+      "name": "Substance Abuse / Addiction Counselor",
+      "imageUrl": "https://images.unsplash.com/photo-1642975967602-653d378f3b5b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtZW50YWwlMjBkb2N0b3J8ZW58MHx8fHwxNzYyMTM1NTk5fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Public",
+      "country": "South Africa"
+    },
+    {
+      "category": "Mental & Behavioral Health",
+      "name": "Behavioral Analyst (BCBA)",
+      "imageUrl": "https://images.unsplash.com/photo-1631558556874-1d127211f574?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxtZW50YWwlMjBkb2N0b3J8ZW58MHx8fHwxNzYyMTM1NTk5fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Private",
+      "country": "South Africa"
+    },
+    {
+      "category": "Mental & Behavioral Health",
+      "name": "Art Therapist / Music Therapist",
+      "imageUrl": "https://images.unsplash.com/photo-1642975967602-653d378f3b5b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtZW50YWwlMjBkb2N0b3J8ZW58MHx8fHwxNzYyMTM1NTk5fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "Virtual & In-Person",
+      "type": "Private",
+      "country": "South Africa"
+    },
+    {
+      "category": "Mental & Behavioral Health",
+      "name": "Peer Support Specialist",
+      "imageUrl": "https://images.unsplash.com/photo-1592323818279-0ff7babdcb75?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtZW50YWwlMjBkb2N0b3J8ZW58MHx8fHwxNzYyMTM1NTk5fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "Virtual",
+      "type": "Public",
+      "country": "South Africa"
+    },
+    {
+      "category": "Allied Health - Therapy & Rehabilitation",
+      "name": "Physical Therapist / Physiotherapist (PT)",
+      "imageUrl": "https://images.unsplash.com/photo-1674702734929-2f301792ddae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxhbGxpZWQlMjBkb2N0b3J8ZW58MHx8fHwxNzYyMTM1NTk5fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Private",
+      "country": "South Africa"
+    },
+    {
+      "category": "Allied Health - Therapy & Rehabilitation",
+      "name": "Occupational Therapist (OT)",
+      "imageUrl": "https://images.unsplash.com/photo-1758574437870-f83c160efd82?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxhbGxpZWQlMjBkb2N0b3J8ZW58MHx8fHwxNzYyMTM1NTk5fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Public",
+      "country": "South Africa"
+    },
+    {
+      "category": "Allied Health - Therapy & Rehabilitation",
+      "name": "Speech-Language Pathologist (SLP)",
+      "imageUrl": "https://images.unsplash.com/photo-1758574437870-f83c160efd82?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxhbGxpZWQlMjBkb2N0b3J8ZW58MHx8fHwxNzYyMTM1NTk5fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "Virtual & In-Person",
+      "type": "Private",
+      "country": "South Africa"
+    },
+    {
+      "category": "Allied Health - Therapy & Rehabilitation",
+      "name": "Respiratory Therapist",
+      "imageUrl": "https://images.unsplash.com/photo-1638598124048-10c5b3f2f964?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhbGxpZWQlMjBkb2N0b3J8ZW58MHx8fHwxNzYyMTM1NTk5fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Public",
+      "country": "South Africa"
+    },
+    {
+      "category": "Allied Health - Therapy & Rehabilitation",
+      "name": "Recreational Therapist",
+      "imageUrl": "https://images.unsplash.com/photo-1638598124048-10c5b3f2f964?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhbGxpZWQlMjBkb2N0b3J8ZW58MHx8fHwxNzYyMTM1NTk5fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Private",
+      "country": "South Africa"
+    },
+    {
+      "category": "Allied Health - Therapy & Rehabilitation",
+      "name": "Kinesiotherapist",
+      "imageUrl": "https://images.unsplash.com/photo-1645066928295-2506defde470?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxhbGxpZWQlMjBkb2N0b3J8ZW58MHx8fHwxNzYyMTM1NTk5fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Private",
+      "country": "South Africa"
+    },
+    {
+      "category": "Allied Health - Diagnostic & Imaging",
+      "name": "Radiologic Technologist / Radiographer",
+      "imageUrl": "https://images.unsplash.com/photo-1674702734929-2f301792ddae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxhbGxpZWQlMjBkb2N0b3J8ZW58MHx8fHwxNzYyMTM1NTk5fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Public",
+      "country": "South Africa"
+    },
+    {
+      "category": "Allied Health - Diagnostic & Imaging",
+      "name": "Medical Sonographer",
+      "imageUrl": "https://images.unsplash.com/photo-1659353887804-fc7f9313021a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxhbGxpZWQlMjBkb2N0b3J8ZW58MHx8fHwxNzYyMTM1NTk5fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Private",
+      "country": "South Africa"
+    },
+    {
+      "category": "Allied Health - Diagnostic & Imaging",
+      "name": "Nuclear Medicine Technologist",
+      "imageUrl": "https://images.unsplash.com/photo-1758574437870-f83c160efd82?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxhbGxpZWQlMjBkb2N0b3J8ZW58MHx8fHwxNzYyMTM1NTk5fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Public",
+      "country": "South Africa"
+    },
+    {
+      "category": "Allied Health - Diagnostic & Imaging",
+      "name": "Cardiovascular Technologist",
+      "imageUrl": "https://images.unsplash.com/photo-1645066928295-2506defde470?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxhbGxpZWQlMjBkb2N0b3J8ZW58MHx8fHwxNzYyMTM1NTk5fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Private",
+      "country": "South Africa"
+    },
+    {
+      "category": "Allied Health - Diagnostic & Imaging",
+      "name": "Electroneurodiagnostic Technologist (EEG)",
+      "imageUrl": "https://images.unsplash.com/photo-1759273975319-2ccef3f99189?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxhbGxpZWQlMjBkb2N0b3J8ZW58MHx8fHwxNzYyMTM1NTk5fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Public",
+      "country": "South Africa"
+    },
+    {
+      "category": "Allied Health - Laboratory Sciences",
+      "name": "Medical Laboratory Scientist (MLS)",
+      "imageUrl": "https://images.unsplash.com/photo-1659353887488-b3c443982a57?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxhbGxpZWQlMjBkb2N0b3J8ZW58MHx8fHwxNzYyMTM1NTk5fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Public",
+      "country": "South Africa"
+    },
+    {
+      "category": "Allied Health - Laboratory Sciences",
+      "name": "Phlebotomist",
+      "imageUrl": "https://images.unsplash.com/photo-1638598124048-10c5b3f2f964?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhbGxpZWQlMjBkb2N0b3J8ZW58MHx8fHwxNzYyMTM1NTk5fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Public",
+      "country": "South Africa"
+    },
+    {
+      "category": "Allied Health - Laboratory Sciences",
+      "name": "Histotechnologist",
+      "imageUrl": "https://images.unsplash.com/photo-1759273975319-2ccef3f99189?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxhbGxpZWQlMjBkb2N0b3J8ZW58MHx8fHwxNzYyMTM1NTk5fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Public",
+      "country": "South Africa"
+    },
+    {
+      "category": "Allied Health - Laboratory Sciences",
+      "name": "Cytotechnologist",
+      "imageUrl": "https://images.unsplash.com/photo-1674702734929-2f301792ddae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxhbGxpZWQlMjBkb2N0b3J8ZW58MHx8fHwxNzYyMTM1NTk5fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Public",
+      "country": "South Africa"
+    },
+    {
+      "category": "Allied Health - Dietetics & Nutrition",
+      "name": "Registered Dietitian / Nutritionist (RDN)",
+      "imageUrl": "https://images.unsplash.com/photo-1638598124048-10c5b3f2f964?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhbGxpZWQlMjBkb2N0b3J8ZW58MHx8fHwxNzYyMTM1NTk5fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "Virtual",
+      "type": "Private",
+      "country": "South Africa"
+    },
+    {
+      "category": "Allied Health - Vision & Hearing",
+      "name": "Optometrist (OD)",
+      "imageUrl": "https://images.unsplash.com/photo-1676552055618-22ec8cde399a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxhbGxpZWQlMjBkb2N0b3J8ZW58MHx8fHwxNzYyMTM1NTk5fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Private",
+      "country": "South Africa"
+    },
+    {
+      "category": "Allied Health - Vision & Hearing",
+      "name": "Optician",
+      "imageUrl": "https://images.unsplash.com/photo-1659353887488-b3c443982a57?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxhbGxpZWQlMjBkb2N0b3J8ZW58MHx8fHwxNzYyMTM1NTk5fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Private",
+      "country": "South Africa"
+    },
+    {
+      "category": "Allied Health - Vision & Hearing",
+      "name": "Audiologist",
+      "imageUrl": "https://images.unsplash.com/photo-1645066928295-2506defde470?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxhbGxpZWQlMjBkb2N0b3J8ZW58MHx8fHwxNzYyMTM1NTk5fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Private",
+      "country": "South Africa"
+    },
+    {
+      "category": "Allied Health - Foot & Ankle",
+      "name": "Podiatrist / Chiropodist (DPM)",
+      "imageUrl": "https://images.unsplash.com/photo-1645066928295-2506defde470?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxhbGxpZWQlMjBkb2N0b3J8ZW58MHx8fHwxNzYyMTM1NTk5fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Private",
+      "country": "South Africa"
+    },
+    {
+      "category": "Allied Health - Orthotics & Prosthetics",
+      "name": "Orthotist / Prosthetist",
+      "imageUrl": "https://images.unsplash.com/photo-1638598124048-10c5b3f2f964?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhbGxpZWQlMjBkb2N0b3J8ZW58MHx8fHwxNzYyMTM1NTk5fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Private",
+      "country": "South Africa"
+    },
+    {
+      "category": "Allied Health - Other",
+      "name": "Athletic Trainer",
+      "imageUrl": "https://images.unsplash.com/photo-1758574437870-f83c160efd82?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxhbGxpZWQlMjBkb2N0b3J8ZW58MHx8fHwxNzYyMTM1NTk5fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Private",
+      "country": "South Africa"
+    },
+    {
+      "category": "Allied Health - Other",
+      "name": "Genetic Counselor",
+      "imageUrl": "https://images.unsplash.com/photo-1659353887804-fc7f9313021a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxhbGxpZWQlMjBkb2N0b3J8ZW58MHx8fHwxNzYyMTM1NTk5fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "Virtual",
+      "type": "Private",
+      "country": "South Africa"
+    },
+    {
+      "category": "Allied Health - Other",
+      "name": "Health Information Administrator",
+      "imageUrl": "https://images.unsplash.com/photo-1642975967602-653d378f3b5b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxhbGxpZWQlMjBkb2N0b3J8ZW58MHx8fHwxNzYyMTM1NTk5fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "Virtual",
+      "type": "Public",
+      "country": "South Africa"
+    },
+    {
+      "category": "Allied Health - Other",
+      "name": "Medical Assistant",
+      "imageUrl": "https://images.unsplash.com/photo-1642975967602-653d378f3b5b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxhbGxpZWQlMjBkb2N0b3J8ZW58MHx8fHwxNzYyMTM1NTk5fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Public",
+      "country": "South Africa"
+    },
+    {
+      "category": "Allied Health - Other",
+      "name": "Perfusionist",
+      "imageUrl": "https://images.unsplash.com/photo-1659353887488-b3c443982a57?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxhbGxpZWQlMjBkb2N0b3J8ZW58MHx8fHwxNzYyMTM1NTk5fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Public",
+      "country": "South Africa"
+    },
+    {
+      "category": "Allied Health - Other",
+      "name": "Dosimetrist",
+      "imageUrl": "https://images.unsplash.com/photo-1759273975319-2ccef3f99189?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxhbGxpZWQlMjBkb2N0b3J8ZW58MHx8fHwxNzYyMTM1NTk5fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Public",
+      "country": "South Africa"
+    },
+    {
+      "category": "Allied Health - Other",
+      "name": "Surgical Technologist",
+      "imageUrl": "https://images.unsplash.com/photo-1638598124048-10c5b3f2f964?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhbGxpZWQlMjBkb2N0b3J8ZW58MHx8fHwxNzYyMTM1NTk5fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Public",
+      "country": "South Africa"
+    },
+    {
+      "category": "Dental Professionals",
+      "name": "General Dentist (DDS, DMD)",
+      "imageUrl": "https://images.unsplash.com/photo-1588776814546-daab30f310ce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkZW50YWwlMjBkb2N0b3J8ZW58MHx8fHwxNzYyMTM1NTk5fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Private",
+      "country": "South Africa"
+    },
+    {
+      "category": "Dental Professionals",
+      "name": "Dental Hygienist",
+      "imageUrl": "https://images.unsplash.com/photo-1643916800611-1302e8d27c38?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxkZW50YWwlMjBkb2N0b3J8ZW58MHx8fHwxNzYyMTM1NTk5fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Private",
+      "country": "South Africa"
+    },
+    {
+      "category": "Dental Professionals",
+      "name": "Orthodontist",
+      "imageUrl": "https://images.unsplash.com/photo-1740410522840-f23fcc3921a3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxkZW50YWwlMjBkb2N0b3J8ZW58MHx8fHwxNzYyMTM1NTk5fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Private",
+      "country": "South Africa"
+    },
+    {
+      "category": "Dental Professionals",
+      "name": "Endodontist",
+      "imageUrl": "https://images.unsplash.com/photo-1643916800611-1302e8d27c38?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxkZW50YWwlMjBkb2N0b3J8ZW58MHx8fHwxNzYyMTM1NTk5fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Private",
+      "country": "South Africa"
+    },
+    {
+      "category": "Dental Professionals",
+      "name": "Periodontist",
+      "imageUrl": "https://images.unsplash.com/photo-1588776814546-daab30f310ce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkZW50YWwlMjBkb2N0b3J8ZW58MHx8fHwxNzYyMTM1NTk5fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Private",
+      "country": "South Africa"
+    },
+    {
+      "category": "Dental Professionals",
+      "name": "Prosthodontist",
+      "imageUrl": "https://images.unsplash.com/photo-1642844819197-5f5f21b89ff8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxkZW50YWwlMjBkb2N0b3J8ZW58MHx8fHwxNzYyMTM1NTk5fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Private",
+      "country": "South Africa"
+    },
+    {
+      "category": "Dental Professionals",
+      "name": "Paediatric Dentist",
+      "imageUrl": "https://images.unsplash.com/photo-1643660527090-bea721ad71f8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxkZW50YWwlMjBkb2N0b3J8ZW58MHx8fHwxNzYyMTM1NTk5fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Private",
+      "country": "South Africa"
+    },
+    {
+      "category": "Dental Professionals",
+      "name": "Oral and Maxillofacial Surgeon",
+      "imageUrl": "https://images.unsplash.com/photo-1642844613096-7b743b7d9915?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZGVudGFsJTIwZG9jdG9yfGVufDB8fHx8MTc2MjEzNTU5OXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Private",
+      "country": "South Africa"
+    },
+    {
+      "category": "Pharmacy Professionals",
+      "name": "Pharmacist",
+      "imageUrl": "https://images.unsplash.com/photo-1729949127879-2d6556e2aee8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cGhhcm1hY3klMjBkb2N0b3J8ZW58MHx8fHwxNzYyMTM1NTk5fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Private",
+      "country": "South Africa"
+    },
+    {
+      "category": "Pharmacy Professionals",
+      "name": "Clinical Pharmacist",
+      "imageUrl": "https://images.unsplash.com/photo-1729949129758-0b668478dce5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwaGFybWFjeSUyMGRvY3RvcnxlbnwwfHx8fDE3NjIxMzU1OTl8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "Virtual & In-Person",
+      "type": "Public",
+      "country": "South Africa"
+    },
+    {
+      "category": "Pharmacy Professionals",
+      "name": "Pharmacy Technician",
+      "imageUrl": "https://images.unsplash.com/photo-1729949129758-0b668478dce5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwaGFybWFjeSUyMGRvY3RvcnxlbnwwfHx8fDE3NjIxMzU1OTl8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Public",
+      "country": "South Africa"
+    },
+    {
+      "category": "Public Health Professionals",
+      "name": "Epidemiologist",
+      "imageUrl": "https://images.unsplash.com/photo-1600048837842-c175e44ad621?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cHVibGljJTIwZG9jdG9yfGVufDB8fHx8MTc2MjEzNTU5OXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "Virtual",
+      "type": "Public",
+      "country": "South Africa"
+    },
+    {
+      "category": "Public Health Professionals",
+      "name": "Biostatistician",
+      "imageUrl": "https://images.unsplash.com/photo-1758691462615-beafbf50bf3c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwdWJsaWMlMjBkb2N0b3J8ZW58MHx8fHwxNzYyMTM1NTk5fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "Virtual",
+      "type": "Public",
+      "country": "South Africa"
+    },
+    {
+      "category": "Public Health Professionals",
+      "name": "Health Educator / Promoter",
+      "imageUrl": "https://images.unsplash.com/photo-1578307985320-34b61a66c195?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwdWJsaWMlMjBkb2N0b3J8ZW58MHx8fHwxNzYyMTM1NTk5fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "Virtual & In-Person",
+      "type": "Public",
+      "country": "South Africa"
+    },
+    {
+      "category": "Public Health Professionals",
+      "name": "Community Health Worker",
+      "imageUrl": "https://images.unsplash.com/photo-1722974180453-305758503804?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwdWJsaWMlMjBkb2N0b3J8ZW58MHx8fHwxNzYyMTM1NTk5fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Public",
+      "country": "South Africa"
+    },
+    {
+      "category": "Public Health Professionals",
+      "name": "Environmental Health Specialist",
+      "imageUrl": "https://images.unsplash.com/photo-1578307898515-d86b8c714b44?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwdWJsaWMlMjBkb2N0b3J8ZW58MHx8fHwxNzYyMTM1NTk5fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Public",
+      "country": "South Africa"
+    },
+    {
+      "category": "Public Health Professionals",
+      "name": "Health Policy Analyst",
+      "imageUrl": "https://images.unsplash.com/photo-1578307985320-34b61a66c195?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwdWJsaWMlMjBkb2N0b3J8ZW58MHx8fHwxNzYyMTM1NTk5fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "Virtual",
+      "type": "Public",
+      "country": "South Africa"
+    },
+    {
+      "category": "Emergency Medical Services (EMS)",
+      "name": "Emergency Medical Technician (EMT)",
+      "imageUrl": "https://images.unsplash.com/photo-1663182115688-490b3948ed31?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxlbWVyZ2VuY3klMjBkb2N0b3J8ZW58MHx8fHwxNzYyMTM1NjAwfDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Public",
+      "country": "South Africa"
+    },
+    {
+      "category": "Emergency Medical Services (EMS)",
+      "name": "Paramedic",
+      "imageUrl": "https://images.unsplash.com/photo-1657470179442-12be86434e22?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxlbWVyZ2VuY3klMjBkb2N0b3J8ZW58MHx8fHwxNzYyMTM1NjAwfDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Public",
+      "country": "South Africa"
+    },
+    {
+      "category": "Alternative & Complementary Medicine",
+      "name": "Chiropractor (DC)",
+      "imageUrl": "https://images.unsplash.com/photo-1659353887804-fc7f9313021a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxhbHRlcm5hdGl2ZSUyMGRvY3RvcnxlbnwwfHx8fDE3NjIxMzU2MDB8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Private",
+      "country": "South Africa"
+    },
+    {
+      "category": "Alternative & Complementary Medicine",
+      "name": "Acupuncturist (LAc)",
+      "imageUrl": "https://images.unsplash.com/photo-1659353887804-fc7f9313021a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxhbHRlcm5hdGl2ZSUyMGRvY3RvcnxlbnwwfHx8fDE3NjIxMzU2MDB8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Private",
+      "country": "South Africa"
+    },
+    {
+      "category": "Alternative & Complementary Medicine",
+      "name": "Naturopathic Doctor (ND)",
+      "imageUrl": "https://images.unsplash.com/photo-1645066928295-2506defde470?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhbHRlcm5hdGl2ZSUyMGRvY3RvcnxlbnwwfHx8fDE3NjIxMzU2MDB8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "Virtual & In-Person",
+      "type": "Private",
+      "country": "South Africa"
+    },
+    {
+      "category": "Alternative & Complementary Medicine",
+      "name": "Traditional Medicine Practitioner (e.g., Sangoma)",
+      "imageUrl": "https://images.unsplash.com/photo-1612636320854-776180f479d8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YWx0ZXJuYXRpdmUlMjBkb2N0b3J8ZW58MHx8fHwxNzYyMTM1NjAwfDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Private",
+      "country": "South Africa"
+    },
+    {
+      "category": "Alternative & Complementary Medicine",
+      "name": "Homeopath",
+      "imageUrl": "https://images.unsplash.com/photo-1612636320854-776180f479d8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YWx0ZXJuYXRpdmUlMjBkb2N0b3J8ZW58MHx8fHwxNzYyMTM1NjAwfDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "Virtual & In-Person",
+      "type": "Private",
+      "country": "South Africa"
+    },
+    {
+      "category": "Alternative & Complementary Medicine",
+      "name": "Massage Therapist",
+      "imageUrl": "https://images.unsplash.com/photo-1659353888352-5dbb14b80eca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxhbHRlcm5hdGl2ZSUyMGRvY3RvcnxlbnwwfHx8fDE3NjIxMzU2MDB8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Private",
+      "country": "South Africa"
+    },
+    {
+      "category": "Caregiving & Social Support",
+      "name": "Home Health Aide / Personal Care Assistant",
+      "imageUrl": "https://images.unsplash.com/photo-1631558556874-1d127211f574?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjYXJlZ2l2aW5nJTIwZG9jdG9yfGVufDB8fHx8MTc2MjEzNTU5OXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "In-Person",
+      "type": "Private",
+      "country": "South Africa"
+    },
+    {
+      "category": "Caregiving & Social Support",
+      "name": "Medical Social Worker",
+      "imageUrl": "https://images.unsplash.com/photo-1668194645752-f7a07fdc5733?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxjYXJlZ2l2aW5nJTIwZG9jdG9yfGVufDB8fHx8MTc2MjEzNTU5OXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "Virtual & In-Person",
+      "type": "Public",
+      "country": "South Africa"
+    },
+    {
+      "category": "Caregiving & Social Support",
+      "name": "Doula / Lactation Consultant",
+      "imageUrl": "https://images.unsplash.com/photo-1602152563796-29267eb24c0f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjYXJlZ2l2aW5nJTIwZG9jdG9yfGVufDB8fHx8MTc2MjEzNTU5OXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "Virtual & In-Person",
+      "type": "Private",
+      "country": "South Africa"
+    },
+    {
+      "category": "Healthcare Administration & Support",
+      "name": "Healthcare Administrator / Manager",
+      "imageUrl": "https://images.unsplash.com/photo-1542868728-79f5b3a92aff?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxoZWFsdGhjYXJlJTIwZG9jdG9yfGVufDB8fHx8MTc2MjEzNTU5OXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "Virtual",
+      "type": "Public",
+      "country": "South Africa"
+    },
+    {
+      "category": "Healthcare Administration & Support",
+      "name": "Medical Biller / Coder",
+      "imageUrl": "https://images.unsplash.com/photo-1646913508331-5ef3f22ba677?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxoZWFsdGhjYXJlJTIwZG9jdG9yfGVufDB8fHx8MTc2MjEzNTU5OXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "Virtual",
+      "type": "Private",
+      "country": "South Africa"
+    },
+    {
+      "category": "Healthcare Administration & Support",
+      "name": "Patient Navigator / Advocate",
+      "imageUrl": "https://images.unsplash.com/photo-1758691461516-7e716e0ca135?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8aGVhbHRoY2FyZSUyMGRvY3RvcnxlbnwwfHx8fDE3NjIxMzU1OTl8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "Virtual",
+      "type": "Public",
+      "country": "South Africa"
+    },
+    {
+      "category": "Healthcare Administration & Support",
+      "name": "Medical Interpreter / Translator",
+      "imageUrl": "https://images.unsplash.com/photo-1542868728-79f5b3a92aff?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxoZWFsdGhjYXJlJTIwZG9jdG9yfGVufDB8fHx8MTc2MjEzNTU5OXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "availability": "Virtual",
+      "type": "Private",
+      "country": "South Africa"
+    }
+  ],
+  "avatars": {
+    "janeDoe": "https://picsum.photos/seed/jane/100/100",
+    "johnSmith": "https://picsum.photos/seed/john/100/100"
+  },
+  "feed": {
+    "post1": "https://picsum.photos/seed/feed1/600/400"
+  },
+  "riskBuddyDecorative": [
+    {
+      "image": "https://picsum.photos/seed/risk-awareness/400/500",
+      "alt": "A person carefully crossing a street at a crosswalk, looking both ways.",
+      "hint": "safety awareness"
+    },
+    {
+      "image": "https://picsum.photos/seed/risk-decision/400/600",
+      "alt": "A signpost with multiple arrows pointing in different directions, symbolizing making a choice.",
+      "hint": "decision making"
+    },
+    {
+      "image": "https://picsum.photos/seed/risk-prevention/400/450",
+      "alt": "Someone wearing a helmet and safety pads while riding a skateboard.",
+      "hint": "safety prevention"
+    },
+    {
+      "image": "https://picsum.photos/seed/risk-help/400/550",
+      "alt": "A person extending a hand to help another person climb up.",
+      "hint": "seeking help"
+    },
+    {
+      "image": "https://picsum.photos/seed/risk-cyber/400/520",
+      "alt": "A padlock icon overlaid on a computer screen, representing cybersecurity.",
+      "hint": "cyber security"
+    },
+    {
+      "image": "https://picsum.photos/seed/risk-health/400/480",
+      "alt": "A collection of healthy foods like fruits and vegetables arranged neatly.",
+      "hint": "health wellness"
+    }
+  ]
+}

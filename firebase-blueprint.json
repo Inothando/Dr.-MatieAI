@@ -1,0 +1,196 @@
+
+{
+  "entities": {
+    "UserProfile": {
+      "title": "User Profile",
+      "description": "Represents a user's public profile and subscription status.",
+      "type": "object",
+      "properties": {
+        "displayName": {
+          "type": "string"
+        },
+        "photoURL": {
+          "type": "string",
+          "format": "uri"
+        },
+        "role": {
+          "type": "string",
+          "enum": [
+            "patient",
+            "provider"
+          ]
+        },
+        "subscription": {
+          "type": "object",
+          "properties": {
+            "plan": { "type": "string", "enum": ["Free", "Pro"] },
+            "aiCheckupsRemaining": { "type": "number", "description": "Free tier gets 10." },
+            "status": { "type": "string", "enum": ["active", "expired"] }
+          }
+        }
+      },
+      "required": [
+        "displayName"
+      ]
+    },
+    "ProviderProfile": {
+      "title": "Provider Profile",
+      "description": "Represents a healthcare provider's detailed public and private profile.",
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "profileImageUrl": {
+          "type": "string",
+          "format": "uri"
+        },
+        "organization": {
+          "type": "string"
+        },
+        "country": {
+          "type": "string"
+        },
+        "city": {
+          "type": "string"
+        },
+        "category": {
+          "type": "string"
+        },
+        "qualifications": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "languages": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "bio": {
+          "type": "object",
+          "properties": {
+            "short": {
+              "type": "string"
+            },
+            "long": {
+              "type": "string"
+            }
+          }
+        },
+        "consultationTypes": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "Virtual",
+              "In-Person",
+              "Home Visit"
+            ]
+          }
+        },
+        "isAvailableNow": {
+          "type": "boolean"
+        },
+        "subscription": {
+          "type": "object",
+          "properties": {
+            "plan": { "type": "string", "enum": ["MatiePro", "MatieClinic", "MatieEnterprise"] },
+            "status": { "type": "string", "enum": ["active", "past_due", "inactive"] },
+            "nextBillingDate": { "type": "string", "format": "date-time" }
+          }
+        },
+        "isVerified": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "name",
+        "category",
+        "country"
+      ]
+    },
+    "Appointment": {
+      "title": "Appointment",
+      "description": "Represents a scheduled appointment between a user and a provider.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string"
+        },
+        "userName": {
+          "type": "string"
+        },
+        "providerId": {
+          "type": "string"
+        },
+        "providerName": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "pending",
+            "accepted",
+            "declined",
+            "completed",
+            "canceled"
+          ]
+        },
+        "videoCallId": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "userId",
+        "providerId",
+        "status"
+      ]
+    },
+    "MedicalProfile": {
+      "title": "Medical Profile",
+      "description": "Stores a user's essential and detailed medical health information.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string"
+        },
+        "personalInfo": {
+          "type": "object",
+          "properties": {
+            "fullName": { "type": "string" },
+            "email": { "type": "string", "format": "email" },
+            "phone": { "type": "string" },
+            "dateOfBirth": { "type": "string", "format": "date" },
+            "gender": { "type": "string" }
+          }
+        }
+      }
+    }
+  },
+  "auth": {
+    "providers": [
+      "google.com"
+    ]
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Stores basic, user-manageable profile information."
+    },
+    "/medicalEssentials/{userId}": {
+        "schema": { "$ref": "#/entities/MedicalProfile" },
+        "description": "Stores a user's essential medical identity."
+    },
+    "/providerProfiles/{providerId}": {
+      "schema": { "$ref": "#/entities/ProviderProfile" },
+      "description": "Stores detailed profiles for healthcare providers including subscription status."
+    },
+    "/appointments/{appointmentId}": {
+      "schema": { "$ref": "#/entities/Appointment" },
+      "description": "Stores appointments."
+    }
+  }
+}

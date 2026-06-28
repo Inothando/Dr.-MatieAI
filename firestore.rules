@@ -1,0 +1,90 @@
+
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Users can read and write to their own document.
+    // All subcollections are only accessible by the user.
+    match /users/{userId} {
+      allow read, write: if request.auth.uid == userId;
+
+      // Users can manage their own emergency contacts
+      match /emergencyContacts/{contactId} {
+        allow read, write, delete: if request.auth.uid == userId;
+      }
+      
+      // Users can manage their own journal entries
+      match /journalEntries/{entryId} {
+        allow read, write, delete: if request.auth.uid == userId;
+      }
+    }
+
+    // Allow users to create and read their own health checkups.
+    // Listing is allowed when querying by the user's own ID.
+    match /checkups/{checkupId} {
+      allow create: if request.auth.uid == request.resource.data.userId;
+      allow read: if request.auth.uid == resource.data.userId;
+      allow list: if request.auth.uid != null && request.query.filters[0][2] == request.auth.uid;
+    }
+
+    // Public posts can be read by anyone, but only created by logged-in users.
+    // Users can only modify their own posts.
+    match /posts/{postId} {
+      allow read: if resource.data.isPublic == true;
+      allow create: if request.auth != null;
+      allow update, delete: if request.auth != null && request.auth.uid == resource.data.authorId;
+    }
+
+    // Subscribers can be added by anyone.
+    match /subscribers/{subscriberId} {
+      allow create: if true;
+    }
+
+    // Appointments can be created by any authenticated user.
+    // Patients can only read their own appointments.
+    // Providers can read appointments assigned to them.
+    // Providers can update the status of their appointments.
+    match /appointments/{appointmentId} {
+      allow create: if request.auth != null && request.auth.uid == request.resource.data.userId;
+      allow read: if request.auth.uid == resource.data.userId || request.auth.uid == resource.data.providerId;
+      allow update: if request.auth.uid == resource.data.providerId;
+    }
+
+    // Provider profiles can be read by anyone, but only updated by the provider themselves.
+    match /providerProfiles/{providerId} {
+      allow read: if true;
+      allow write: if request.auth.uid == providerId;
+    }
+    
+    // MEDICAL PROFILE DATA: Users can only read/write their own data.
+    match /medicalEssentials/{userId} {
+      allow read, write: if request.auth.uid == userId;
+    }
+    match /medicalConditions/{userId} {
+      allow read, write: if request.auth.uid == userId;
+    }
+    match /medicalMedications/{userId} {
+      allow read, write: if request.auth.uid == userId;
+    }
+    match /medicalSurgeries/{userId} {
+      allow read, write: if request.auth.uid == userId;
+    }
+    match /medicalVaccines/{userId} {
+      allow read, write: if request.auth.uid == userId;
+    }
+    match /lifestyleProfiles/{userId} {
+      allow read, write: if request.auth.uid == userId;
+    }
+    match /reproductiveHealth/{userId} {
+      allow read, write: if request.auth.uid == userId;
+    }
+    match /mentalHealth/{userId} {
+      allow read, write: if request.auth.uid == userId;
+    }
+     match /disabilityProfiles/{userId} {
+      allow read, write: if request.auth.uid == userId;
+    }
+  }
+}
+
+    

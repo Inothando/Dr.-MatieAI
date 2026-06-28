@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donate to Dr. MatieAI</title>
+    <style>
+      body {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        background-color: #F8F9FB;
+        margin: 0;
+        padding: 20px;
+        color: #333;
+      }
+      .donation-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 80vh;
+        text-align: center;
+        flex-direction: column;
+      }
+      .donation-header h1 {
+        font-size: 32px;
+        font-weight: 700;
+        color: #0072FF;
+        margin-bottom: 10px;
+      }
+      .donation-header h2 {
+        font-size: 26px;
+        font-weight: 700;
+        color: #222;
+        margin-bottom: 10px;
+      }
+      .donation-header p {
+        font-size: 16px;
+        color: #555;
+        max-width: 500px;
+        margin: 0 auto 20px;
+        line-height: 1.5;
+      }
+      .donation-box {
+        background: #fff;
+        padding: 20px 30px;
+        border-radius: 12px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        max-width: 400px;
+        width: 100%;
+      }
+      #PayFastAmount:focus {
+        outline: none;
+        border-color: #00C6FF;
+        box-shadow: 0 0 10px rgba(0, 198, 255, 0.7);
+        transition: all 0.3s ease;
+      }
+      .donate-btn {
+        background-color: #0072FF;
+        color: white;
+        font-size: 18px;
+        font-weight: 600;
+        padding: 12px 28px;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        margin-top: 15px;
+        transition: all 0.3s ease;
+        box-shadow: 0 0 0px rgba(0, 114, 255, 0.7);
+        animation: pulse 2s infinite;
+      }
+      .donate-btn:hover {
+        transform: scale(1.05);
+        box-shadow: 0 0 20px rgba(0, 114, 255, 0.9);
+      }
+      @keyframes pulse {
+        0% { transform: scale(1); box-shadow: 0 0 0px rgba(0, 114, 255, 0.7); }
+        50% { transform: scale(1.05); box-shadow: 0 0 20px rgba(0, 114, 255, 0.9); }
+        100% { transform: scale(1); box-shadow: 0 0 0px rgba(0, 114, 255, 0.7); }
+      }
+    </style>
+</head>
+<body>
+    <div class="donation-container">
+        <div class="donation-header">
+            <h1>Donate to Dr. MatieAI</h1>
+            <h2>Support Dr. MatieAI to Save Lives</h2>
+            <p>
+            Help make quality healthcare accessible to all, regardless of location or income.  
+            Even a small gift makes a big difference — donate from just <strong>R5</strong> and join us in changing lives.
+            </p>
+        </div>
+
+        <div class="donation-box">
+            <form name="PayFastDonateForm" action="https://payment.payfast.io/eng/process" method="post">
+            <!-- Required Fields -->
+            <input type="hidden" name="cmd" value="_paynow">
+            <input type="hidden" name="receiver" value="27386289">
+
+            <!-- Redirect URLs -->
+            <input type="hidden" name="return_url" value="https://drmatieai.online/thank-you">
+            <input type="hidden" name="cancel_url" value="https://drmatieai.online/donate">
+
+            <!-- Item Info -->
+            <input type="hidden" name="item_name" maxlength="255" value="Donate To Save Lives">
+            <input type="hidden" name="item_description" maxlength="255" value="Support Dr. MatieAI to save lives worldwide. Help make quality healthcare accessible to all, regardless of location or income. Donate from just 0.025USD (R5), every contribution saves lives.">
+
+            <!-- Donation Amount -->
+            <label for="PayFastAmount" style="font-weight:600; font-size:16px; display:block; margin-bottom:8px;">
+                Donation Amount (ZAR):
+            </label>
+            <input required id="PayFastAmount" type="number" step=".01" name="amount" min="5.00" placeholder="5.00" value="100" style="padding:10px; border-radius:6px; border:1px solid #ccc; font-size:15px; width:100%;">
+
+            <!-- Donate Button -->
+            <br>
+            <button type="submit" class="donate-btn">
+                Donate Now
+            </button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

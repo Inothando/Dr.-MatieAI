@@ -1,0 +1,43 @@
+
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Users can read and write to their own document.
+    // All subcollections are only accessible by the user.
+    match /users/{userId} {
+      allow read, write: if request.auth.uid == userId;
+
+      // Users can manage their own emergency contacts
+      match /emergencyContacts/{contactId} {
+        allow read, write, delete: if request.auth.uid == userId;
+      }
+      
+      // Users can manage their own journal entries
+      match /journalEntries/{entryId} {
+        allow read, write, delete: if request.auth.uid == userId;
+      }
+    }
+
+    // Allow users to create and read their own health checkups.
+    // Listing is allowed when querying by the user's own ID.
+    match /checkups/{checkupId} {
+      allow create: if request.auth.uid == request.resource.data.userId;
+      allow read: if request.auth.uid == resource.data.userId;
+      allow list: if request.auth.uid != null && request.query.filters[0][2] == request.auth.uid;
+    }
+
+    // Public posts can be read by anyone, but only created by logged-in users.
+    // Users can only modify their own posts.
+    match /posts/{postId} {
+      allow read: if resource.data.isPublic == true;
+      allow create: if request.auth != null;
+      allow update, delete: if request.auth != null && request.auth.uid == resource.data.authorId;
+    }
+
+    // Subscribers can be added by anyone.
+    match /subscribers/{subscriberId} {
+      allow create: if true;
+    }
+  }
+}
